@@ -1,0 +1,151 @@
+[ {
+  "name" : "Buffalo Sabres",
+  "win" : "0.388",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Hartford Whalers",
+  "win" : "0.388",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Minnesota North Stars",
+  "win" : "0.338",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "New York Islanders",
+  "win" : "0.312",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Quebec Nordiques",
+  "win" : "0.2",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Toronto Maple Leafs",
+  "win" : "0.287",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Vancouver Canucks",
+  "win" : "0.35",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Winnipeg Jets",
+  "win" : "0.325",
+  "year" : 1990,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Buffalo Sabres",
+  "win" : "0.388",
+  "year" : 1991,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Calgary Flames",
+  "win" : "0.388",
+  "year" : 1991,
+  "scrapeTime" : 1739169522
+}, {
+  "name" : "Hartford Whalers",
+  "win" : "0.325",
+  "year" : 1991,
+  "scrapeTime" : 1739169524
+}, {
+  "name" : "Quebec Nordiques",
+  "win" : "0.25",
+  "year" : 1991,
+  "scrapeTime" : 1739169524
+}, {
+  "name" : "San Jose Sharks",
+  "win" : "0.212",
+  "year" : 1991,
+  "scrapeTime" : 1739169524
+}, {
+  "name" : "Toronto Maple Leafs",
+  "win" : "0.375",
+  "year" : 1991,
+  "scrapeTime" : 1739169524
+}, {
+  "name" : "Edmonton Oilers",
+  "win" : "0.31",
+  "year" : 1992,
+  "scrapeTime" : 1739169524
+}, {
+  "name" : "Hartford Whalers",
+  "win" : "0.31",
+  "year" : 1992,
+  "scrapeTime" : 1739169524
+}, {
+  "name" : "Ottawa Senators",
+  "win" : "0.119",
+  "year" : 1992,
+  "scrapeTime" : 1739169527
+}, {
+  "name" : "San Jose Sharks",
+  "win" : "0.131",
+  "year" : 1992,
+  "scrapeTime" : 1739169527
+}, {
+  "name" : "Tampa Bay Lightning",
+  "win" : "0.274",
+  "year" : 1992,
+  "scrapeTime" : 1739169527
+}, {
+  "name" : "Mighty Ducks of Anaheim",
+  "win" : "0.393",
+  "year" : 1993,
+  "scrapeTime" : 1739169527
+}, {
+  "name" : "Edmonton Oilers",
+  "win" : "0.298",
+  "year" : 1993,
+  "scrapeTime" : 1739169527
+}, {
+  "name" : "Florida Panthers",
+  "win" : "0.393",
+  "year" : 1993,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "Hartford Whalers",
+  "win" : "0.321",
+  "year" : 1993,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "Los Angeles Kings",
+  "win" : "0.321",
+  "year" : 1993,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "Ottawa Senators",
+  "win" : "0.167",
+  "year" : 1993,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "San Jose Sharks",
+  "win" : "0.393",
+  "year" : 1993,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "Tampa Bay Lightning",
+  "win" : "0.357",
+  "year" : 1993,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "Winnipeg Jets",
+  "win" : "0.286",
+  "year" : 1993,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "Mighty Ducks of Anaheim",
+  "win" : "0.333",
+  "year" : 1994,
+  "scrapeTime" : 1739169529
+}, {
+  "name" : "Dallas Stars",
+  "win" : "0.354",
+  "year" : 1994,
+  "scrapeTime" : 1739169529
+} ]
